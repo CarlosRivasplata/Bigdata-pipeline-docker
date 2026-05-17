@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+._*
+
+# Spark
+spark-warehouse/
+
+# Logs
+logs/
+*.log
+
+# Docker
+*.pid
+
+# Superset exports temporales
+dashboard_export_*/
+
+# Entornos virtuales
+venv/
+.env/
+
+# IntelliJ / PyCharm
+.idea/
+
+# Kafka
+tmp/
+
+# Archivos comprimidos
+*.zip
+*.tar
+*.gz
+*.7z
+
+# Carpeta de imágenes pesadas
+imagenes/
